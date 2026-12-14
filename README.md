@@ -198,7 +198,7 @@ Outside the editor, I've co-run a tutoring program since 2021 that grew from **3
 
 <br/>
 
-> **AU – Digital business** · Hyderabad
+> **AU – Digital business** · Bengaluru
 
 ```
 ├── AI-assisted internal tooling
