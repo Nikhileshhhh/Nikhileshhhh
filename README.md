@@ -194,7 +194,7 @@ Outside the editor, I've co-run a tutoring program since 2021 that grew from **3
 ## 🏢 Where I've worked
 
 <details open>
-<summary><b>&nbsp;🏭&nbsp; AI Developer Intern &nbsp;·&nbsp; ABB Global Industries and Services Pvt. Ltd.</b> &nbsp;&nbsp;<code>Jul 2026 → Present</code></summary>
+<summary><b>&nbsp;🏭&nbsp; AI Developer Intern &nbsp;·&nbsp; ABB Global Industries and Services Pvt. Ltd.</b> &nbsp;&nbsp;<code>Jul 2026 → Oct 2026</code></summary>
 
 <br/>
 
